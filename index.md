@@ -4,6 +4,7 @@ title: Ariadne Threadkit
 
 # Ariadne Threadkit
 
+Write it. Find it.
 A notepad for technical work: developers, system administrators, DevOps,
 students and security people. Your notes stay on your computer, in Windows or Linux.
 
@@ -19,6 +20,7 @@ students and security people. Your notes stay on your computer, in Windows or Li
 - [Terms of service](terms/)
 
 ## Contact
+1punkyape@gmail.com
 
 Questions about the app or these policies: open an issue at
 [github.com/abc232648-cloud/ariadne-threadkit/issues](https://github.com/abc232648-cloud/ariadne-threadkit/issues).
