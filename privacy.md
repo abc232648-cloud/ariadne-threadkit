@@ -77,6 +77,6 @@ the publisher or anyone else. Links in notes open in your own browser.
 If this policy changes, the new version is posted on this page with a new date.
 
 ## Contact
-
+1punkyape@gmail.com
 Open an issue at
 [github.com/abc232648-cloud/ariadne-threadkit/issues](https://github.com/abc232648-cloud/ariadne-threadkit/issues).
