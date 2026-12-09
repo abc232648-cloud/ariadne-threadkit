@@ -11,7 +11,21 @@ Last updated: 9 December 2026
 
 Your notes stay on your computer. The app has no servers, no account of its
 own, no tracking and no advertising. It connects to the internet only when you
-choose to use Google Drive, OneDrive or Dropbox, and then only to that service.
+choose to use Google Drive, OneDrive or Dropbox, and then only to that service,
+and once a day to GitHub to see whether a new version is out. You can turn that
+check off.
+
+## Checking for a new version
+
+- Once a day the app asks GitHub, where its releases are published, for the
+  number of the newest version. You can turn this off in Settings, under AI and
+  network, or check by hand with Check now.
+- The request carries nothing about you, your notes or how you use the app. Like
+  any website, GitHub sees your computer's internet address when it answers.
+  GitHub's own privacy statement covers what it does with that.
+- The app never downloads or installs anything by itself. When a new version
+  is out it says so, and Download opens the release's page on GitHub in your
+  browser.
 
 ## What the app keeps, and where
 

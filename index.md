@@ -15,6 +15,20 @@ students and security people. Your notes stay on your computer, in Windows or Li
 - A workspace can be locked with a passcode and is then encrypted on your computer.
 - There is no account, no tracking and no advertising.
 
+## Download
+
+Get the newest version from the
+[releases page](https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest).
+
+**Windows:** download `Ariadne Threadkit_…_x64-setup.exe` and open it.
+The installer isn't signed yet, so Windows may show a blue box
+"Windows protected your PC". Click **More info**, then **Run anyway**.
+It installs for your user only and doesn't need administrator rights.
+
+**Linux** (Debian, Ubuntu and similar): coming soon.
+
+The app tells you when a new version is out (you can switch this off in Settings).
+
 ## Policies
 
 - [Privacy policy](privacy/)
