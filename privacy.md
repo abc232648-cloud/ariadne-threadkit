@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy policy: Ariadne Threadkit
 
-Last updated: 4 December 2026
+Last updated: 9 December 2026
 
 ## The short version
 
@@ -26,6 +26,13 @@ choose to use Google Drive, OneDrive or Dropbox, and then only to that service.
   open workspace. Nothing is sent anywhere. Secrets are never suggested.
 - **Secrets** (keys, tokens, passwords) are blurred on screen if you choose.
   They are left out of files you save unless you choose to keep them.
+- **Copying a note** puts its text on your computer's clipboard, where other
+  apps and the clipboard history can read it. Secrets are left out. If you
+  chose to keep secrets, the app asks before copying any.
+- **Dragging a note out** of the list writes it as a .md file in your
+  computer's temp folder, so File Explorer or another app can take it. That
+  copy is not encrypted. It is deleted after two minutes, or when the app next
+  starts. Secrets are left out of it unless you chose to keep them.
 
 ## Backups
 
