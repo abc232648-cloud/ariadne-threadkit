@@ -59,6 +59,7 @@ version apply to that version. Changes to these terms are posted on this page
 with a new date.
 
 ## Contact
-1punkyape@gmail.com
+Email: 1punkyape@gmail.com
+
 Open an issue at
 [github.com/abc232648-cloud/ariadne-threadkit/issues](https://github.com/abc232648-cloud/ariadne-threadkit/issues).
