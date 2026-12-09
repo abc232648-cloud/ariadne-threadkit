@@ -33,8 +33,8 @@ The app tells you when a new version is out (you can switch this off in Settings
 
 ## Policies
 
-- [Privacy policy](privacy/)
-- [Terms of service](terms/)
+- [Privacy policy](privacy.md)
+- [Terms of service](terms.md)
 
 ## Contact
 1punkyape@gmail.com
