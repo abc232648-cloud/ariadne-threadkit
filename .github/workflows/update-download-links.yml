@@ -1,0 +1,50 @@
+name: Update download links
+
+# Runs when a release is published, once a day as a backup, or by hand.
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-download-links
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Point the buttons at the newest release
+        id: links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A new release's files can take a few minutes to upload, so try for up to 15 minutes.
+          for try in $(seq 1 30); do
+            gh api "repos/${{ github.repository }}/releases/latest" > /tmp/release.json
+            if result=$(python3 .github/scripts/update_download_links.py < /tmp/release.json); then break; fi
+            [ "$try" = 30 ] && exit 1
+            sleep 30
+          done
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          echo "tag=$(python3 -c 'import json;print(json.load(open("/tmp/release.json"))["tag_name"])')" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and rebuild the site
+        if: steps.links.outputs.result == 'changed'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Download links for ${{ steps.links.outputs.tag }}"
+          git push
+          # Pushes made with this token don't always start a Pages build, so ask for one.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will rebuild."
