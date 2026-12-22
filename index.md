@@ -21,7 +21,7 @@ students and security people. Your notes stay on your computer, in Windows or Li
 
 ### Windows
 
-<p><a class="download-button" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">Download for Windows (.exe)</a></p>
+<p><a class="download-button" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.19.3/Ariadne-Threadkit_0.19.3_x64-setup.exe">Download for Windows (.exe)</a></p>
 <p class="checksum" id="sha-windows"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in PowerShell: <code>Get-FileHash .\Ariadne-Threadkit_*_x64-setup.exe</code></p>
 
 Open the downloaded file. The installer isn't signed yet, so Windows may show a
@@ -30,7 +30,7 @@ It installs for your user only and doesn't need administrator rights.
 
 ### Linux (Debian, Ubuntu and similar)
 
-<p><a class="download-button" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">Download for Linux (.deb)</a></p>
+<p><a class="download-button" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.19.3/Ariadne-Threadkit_0.19.3_amd64.deb">Download for Linux (.deb)</a></p>
 <p class="checksum" id="sha-linux"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in a terminal: <code>sha256sum Ariadne-Threadkit_*_amd64.deb</code></p>
 
 Then, in a terminal in the download folder, run:
@@ -42,8 +42,9 @@ Older versions and checksums are on the
 [releases page](https://github.com/abc232648-cloud/ariadne-threadkit/releases).
 
 <script>
-// Points the buttons straight at the newest release's files. Without this
-// (or if GitHub doesn't answer) they open the releases page instead.
+// Points the buttons at the newest release's files. Without this (or if
+// GitHub doesn't answer) they still download 0.19.3 directly.
+// When you publish a release, update the two button links above too.
 fetch("https://api.github.com/repos/abc232648-cloud/ariadne-threadkit/releases/latest")
   .then((r) => (r.ok ? r.json() : Promise.reject()))
   .then((release) => {
