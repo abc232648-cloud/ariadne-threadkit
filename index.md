@@ -42,9 +42,9 @@ Older versions and checksums are on the
 [releases page](https://github.com/abc232648-cloud/ariadne-threadkit/releases).
 
 <script>
-// Points the buttons at the newest release's files. Without this (or if
-// GitHub doesn't answer) they still download 0.19.3 directly.
-// When you publish a release, update the two button links above too.
+// Shows the newest release's size and SHA-256 on the page. The button links
+// themselves are kept current by .github/workflows/update-download-links.yml,
+// so a click downloads the file even if GitHub doesn't answer here.
 fetch("https://api.github.com/repos/abc232648-cloud/ariadne-threadkit/releases/latest")
   .then((r) => (r.ok ? r.json() : Promise.reject()))
   .then((release) => {
