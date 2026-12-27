@@ -12,8 +12,14 @@ students and security people. Your notes stay on your computer, in Windows or Li
 - It recognises commands, errors, logs, code and secrets as you type.
 - **Memory** remembers the commands, errors and fixes in your notes, so you can
   find that fix again.
-- A workspace can be locked with a passcode and is then encrypted on your computer.
+- Your notes can be encrypted on your computer, with no password to type each day.
+  Add a passcode if you want one.
 - There is no account, no tracking and no advertising.
+
+<p><img src="{{ '/media/home-top_note-with-commands_light.png' | relative_url }}" width="2240" height="1400" alt="A note about a server problem in Ariadne Threadkit, with its commands and error marked." style="box-sizing:border-box;width:100%;height:auto;border:1px solid #d9d5cc;border-radius:8px"></p>
+
+**[See it work](demo.md):** short clips of the app finding an old fix and answering a
+question.
 
 ## Download
 

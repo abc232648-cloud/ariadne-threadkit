@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Point the buttons at the newest release
         id: links
@@ -45,6 +47,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Download links for ${{ steps.links.outputs.tag }}"
-          git push
+          git push origin HEAD:main
           # Pushes made with this token don't always start a Pages build, so ask for one.
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will rebuild."
