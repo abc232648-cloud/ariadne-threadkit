@@ -27,7 +27,7 @@ question.
 
 ### Windows
 
-<p><a class="download-button" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.1/Ariadne-Threadkit_0.23.1_x64-setup.exe">Download for Windows (.exe)</a></p>
+<p><a class="download-button" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.2/Ariadne-Threadkit_0.23.2_x64-setup.exe">Download for Windows (.exe)</a></p>
 <p class="checksum" id="sha-windows"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in PowerShell: <code>Get-FileHash .\Ariadne-Threadkit_*_x64-setup.exe</code></p>
 
 Open the downloaded file. The installer isn't signed yet, so Windows may show a
@@ -36,7 +36,7 @@ It installs for your user only and doesn't need administrator rights.
 
 ### Linux (Debian, Ubuntu and similar)
 
-<p><a class="download-button" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.1/Ariadne-Threadkit_0.23.1_amd64.deb">Download for Linux (.deb)</a></p>
+<p><a class="download-button" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.2/Ariadne-Threadkit_0.23.2_amd64.deb">Download for Linux (.deb)</a></p>
 <p class="checksum" id="sha-linux"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in a terminal: <code>sha256sum Ariadne-Threadkit_*_amd64.deb</code></p>
 
 Then, in a terminal in the download folder, run:
