@@ -9,6 +9,7 @@
     {% endif %}
   </a>
   <nav class="site-nav" aria-label="Primary">
+    <a class="nav-link" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
     <a class="nav-link" href="{{ '/demo/' | relative_url }}"{% if page.url == '/demo/' %} aria-current="page"{% endif %}>See it work</a>
     <a class="nav-link" href="{{ '/guide/' | relative_url }}"{% if page.url == '/guide/' %} aria-current="page"{% endif %}>Guide</a>
     <a class="nav-link" href="{{ '/privacy/' | relative_url }}"{% if page.url == '/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
