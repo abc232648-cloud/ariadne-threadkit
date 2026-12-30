@@ -101,7 +101,7 @@ thread_spine: true
   <div class="station-head" style="margin-bottom:0;align-items:center;">
     <div>
       <h2 id="try-heading">Download Ariadne Threadkit</h2>
-      <p style="margin-top:8px;">For Windows and Linux. Free for personal use and needs no account.</p>
+      <p style="margin-top:8px;">For Windows and Linux. Free, open source, and needs no account.</p>
     </div>
     <div>
       <a class="btn" href="{{ '/#download' | relative_url }}">Download for Windows or Linux</a>

@@ -9,22 +9,22 @@ thread_spine: true
 
 # Terms of service: Ariadne Threadkit
 
-Last updated: 4 December 2026
+Last updated: 30 December 2026
 
 By installing or using Ariadne Threadkit ("the app"), you agree to these terms.
 
-## 1. Free for personal use
+## 1. Free and open source
 
-You may install and use the app free of charge for your own personal,
-non-commercial use, on as many of your own computers as you like.
+From version 0.23.3, the app is free software under the GNU General Public
+License, version 3 or later (the GPL). You may use it for any purpose, on as
+many computers as you like, at no cost. The licence comes with the app and is
+at [gnu.org/licenses/gpl-3.0](https://www.gnu.org/licenses/gpl-3.0.html).
 
-## 2. What you may not do
+## 2. Sharing and changing it
 
-You may not:
-- sell, rent, sublicense or redistribute the app or its installers
-- remove or change its notices
-- copy, modify, decompile or reverse engineer it, except where the law allows
-  this despite these terms
+The GPL lets you share the app and change it. If you pass it on, changed or
+not, you do so under the GPL too: keep its notices and offer the source code.
+Where these terms and the GPL differ, the GPL decides.
 
 ## 3. Your notes
 

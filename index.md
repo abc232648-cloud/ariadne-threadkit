@@ -103,7 +103,7 @@ thread_spine: true
       <a class="btn" href="#download">Download for Windows or Linux</a>
       <a href="{{ '/demo/' | relative_url }}">See it work</a>
     </div>
-    <span class="meta">Free for personal use. Notes stay on your computer. No account.</span>
+    <span class="meta">Free and open source. Notes stay on your computer. No account.</span>
   </div>
 </section>
 

@@ -81,13 +81,12 @@ that is set up).
 
 Every shortcut: press **Ctrl+/** in the app, or see [Keyboard shortcuts](#keyboard-shortcuts) below.
 
-
 ## Getting started
 
 **Install (Linux, Debian/Ubuntu):**
 
 ```bash
-sudo apt install ./"Ariadne-Threadkit_0.23.2_amd64.deb"
+sudo apt install ./"Ariadne-Threadkit_0.23.3_amd64.deb"
 ```
 
 It appears in the applications menu as **Ariadne Threadkit** (under Office).
@@ -236,6 +235,11 @@ never the app. Only http, https and mailto links are allowed.
 
 `[[Another note]]` links to a note in the same workspace; that note shows
 "Linked from" at the bottom.
+
+**Linked**, the line under the note, shows the notes linked to it: first the
+ones whose `[[links]]` point here, then the ones Threadkit links (point at one
+to see why). Click one to open it; **×** on a Threadkit link means *not linked*,
+and it won't be suggested here again. **+N more** opens them all in Threadkit.
 
 ### Pictures and files
 
@@ -487,10 +491,11 @@ belong to no note. Tasks stay in the workspace they were made in.
   they combine, e.g. *High priority · Project “Lab” · Due within a week*. Each
   shows as a chip with **×**; **Search tasks** finds words in tasks, their
   notes and steps; **Clear** shows everything again.
-- The tasks open in the main area as a **List**, a **Board** (To do, Doing,
-  Blocked, Done: drag a card to change its status) or a **Calendar** (drag a
-  task onto a day to set its due date, or onto *No due date* to clear it).
-  **Done** shows ticked tasks too. **Esc** closes the view.
+- The tasks open in the main area as a **List**. **Done** shows ticked tasks
+  too. **Esc** closes the view. A **Board** (To do, Doing, Blocked, Done: drag
+  a card to change its status) and a **Calendar** (drag a task onto a day to
+  set its due date) are kept for those who want them: Ctrl+K ▸ *Tasks: board*
+  or *Tasks: calendar*.
 - **Click a task** to see it in full: status, priority, due date, project,
   steps and history, with **‹ Previous / Next ›** (Alt+Up/Down). A note's task
   shows its note beside it, ready to edit. Drag the line between the tasks
@@ -589,20 +594,18 @@ project. One **Undo** brings deleted notes back.
 
 ### Templates
 
-An empty note offers **Report**, **Meeting**, **Incident**, **Letter** and **All
+An empty note offers **Report**, **Meeting**, **Incident** and **All
 templates…** under its first line; they go once you type. There's also
 **New from template** (the **▾** beside New note) or Insert ▸ **Template** (into the open note).
-Built-in templates, in groups:
+Four short examples come with the app, plus Blank:
 
 | Group | Templates |
 | --- | --- |
-| Everyday | Blank, Letter, Report, Meeting notes, Checklist, Daily log |
-| Career | CV / résumé, Cover letter |
-| Security testing | Penetration test report, Web app & API test, Vulnerability finding |
-| SOC & SIEM | Alert triage (SOC ticket), Incident response report, SOC shift handover, SIEM detection rule, Threat hunt |
-| Cyber analysis | Threat model (STRIDE), Malware analysis, CTF / lab write-up |
-| Code & engineering | Incident report, Runbook / how-to, Bug report, Release notes, README / project docs, Design document, API endpoint docs, Code review notes |
-| Research | Research paper, Literature review, Research notes, Experiment log |
+| Everyday | Blank, Report, Meeting notes |
+| Code & engineering | Incident report |
+| Security testing | Penetration test report |
+
+Any note can be a template: ⋯ ▸ **Save as template…**, or ⋯ ▸ **Duplicate** for a one-off copy.
 
 - **Your own:** ⋯ ▸ **Save as template…** on any note. Yours are listed first.
 - **Groups:** each template's ⋯ menu moves it to another group or a new group
@@ -682,7 +685,7 @@ says **Seen before in N notes**, with the last fix written there and what
 didn't work. **Open the fix** goes to that line; **Dismiss** keeps that error
 quiet for this session.
 
-**Make a brief** (Ctrl+K ▸ Make a brief, or from Threadkit ▸ Ask). Turns what
+**Make a brief** (Tools ▸ Make a brief, Ctrl+K ▸ Make a brief, or from Threadkit ▸ Ask). Turns what
 Threadkit recorded in a time range, optionally only notes about a host or word, into
 a **Handover** (still open, then the timeline), **Stand-up** (done, next,
 blockers), **Postmortem** (timeline, fixes and causes, follow-ups, places for
@@ -701,7 +704,14 @@ With **Blur secrets** on (Settings ▸ Secrets), passwords and keys show as
 ## Security tools
 
 **Tools** in the toolbar works on the selected text (or the whole note when
-nothing is selected):
+nothing is selected).
+
+**What you write** (asked once at the first start, changed in Settings ▸ Notes)
+sets what Tools shows first: *Security work* shows every tool, *Technical
+notes* puts the security tools under **Security tools ▸**, and *Everyday notes*
+puts all but Make a brief, Check writing and the time under **More tools ▸**.
+**Tools ▸ Pin to toolbar** puts Brief, IOCs, CVSS, Defang, SHA-256 or UTC time
+beside Tools, one click away; pick it again to unpin.
 
 | Tool | What it does |
 | --- | --- |
@@ -979,7 +989,7 @@ The parts are listed on the left; click one to jump to it.
 | Part | Settings |
 | --- | --- |
 | Appearance | Theme (same as the computer, light, dark); text size; note font and code font (Source Serif 4 for notes and JetBrains Mono for code at first; also Inter, IBM Plex Sans/Mono, Fira Code, Cascadia Code, Source Code Pro, or your system's), code text size (Small, Medium, Large; it follows the note's text size), with a preview |
-| Notes | List order; when the Trash empties itself; word suggestions; Vim keys and line numbers in code blocks; line numbers on every line; attached files inside saved PDFs; Snippets…; Templates and groups… |
+| Notes | What you write (which tools Tools shows first); list order; when the Trash empties itself; word suggestions; Vim keys and line numbers in code blocks; line numbers on every line; attached files inside saved PDFs; Snippets…; Templates and groups… |
 | Secrets | Blur on screen; leave out of saved files and printing |
 | Workspaces | Opens Workspaces |
 | Backups | Status of the last backup; opens Backups |
