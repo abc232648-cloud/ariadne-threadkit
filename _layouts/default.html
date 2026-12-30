@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-GB' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.title and page.url != '/' %}
+    <title>{{ page.title }} — {{ site.title }}</title>
+  {% else %}
+    <title>{{ site.title }} — Write it. Find it.</title>
+  {% endif %}
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="color-scheme" content="light dark">
+  {% include head-custom.html %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrap">
+    {% include header.html %}
+    <main id="main" class="page-main{% if page.prose %} page-prose{% endif %}">
+      {% if page.thread_spine %}
+        <div class="thread-spine">
+          <div class="thread-line" aria-hidden="true"></div>
+          <div class="thread-node thread-node--start" aria-hidden="true"></div>
+          <div class="thread-node thread-node--end" aria-hidden="true"></div>
+          {{ content }}
+        </div>
+      {% else %}
+        {{ content }}
+      {% endif %}
+    </main>
+    {% include footer.html %}
+  </div>
+  {% if page.prose %}
+  <script>
+    document.querySelectorAll('.page-prose table').forEach((t) => {
+      if (t.parentElement && t.parentElement.classList.contains('table-scroll')) return;
+      const w = document.createElement('div');
+      w.className = 'table-scroll';
+      t.parentNode.insertBefore(w, t);
+      w.appendChild(t);
+    });
+  </script>
+  {% endif %}
+</body>
+</html>

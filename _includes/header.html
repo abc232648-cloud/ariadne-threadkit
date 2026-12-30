@@ -1,0 +1,17 @@
+<header class="masthead">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Ariadne Threadkit. Write it. Find it.">
+    {% if page.url == '/' %}
+      <img class="logo-light" src="{{ '/assets/logos/horizontal-tagline-animated-light.svg' | relative_url }}" width="1015" height="164" alt="Ariadne Threadkit. Write it. Find it.">
+      <img class="logo-dark" src="{{ '/assets/logos/horizontal-tagline-animated-dark.svg' | relative_url }}" width="1015" height="164" alt="Ariadne Threadkit. Write it. Find it.">
+    {% else %}
+      <img class="logo-light" src="{{ '/assets/logos/horizontal-tagline-light.svg' | relative_url }}" width="1015" height="164" alt="Ariadne Threadkit. Write it. Find it.">
+      <img class="logo-dark" src="{{ '/assets/logos/horizontal-tagline-dark.svg' | relative_url }}" width="1015" height="164" alt="Ariadne Threadkit. Write it. Find it.">
+    {% endif %}
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a class="nav-link" href="{{ '/demo/' | relative_url }}"{% if page.url == '/demo/' %} aria-current="page"{% endif %}>See it work</a>
+    <a class="nav-link" href="{{ '/guide/' | relative_url }}"{% if page.url == '/guide/' %} aria-current="page"{% endif %}>Guide</a>
+    <a class="nav-link" href="{{ '/privacy/' | relative_url }}"{% if page.url == '/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
+    <a class="btn" href="{% if page.url == '/' %}#download{% else %}{{ '/#download' | relative_url }}{% endif %}">Download</a>
+  </nav>
+</header>

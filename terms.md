@@ -1,6 +1,10 @@
 ---
 title: Terms of service
+description: Terms of service for Ariadne Threadkit.
 permalink: /terms/
+layout: default
+prose: true
+thread_spine: true
 ---
 
 # Terms of service: Ariadne Threadkit
@@ -25,7 +29,7 @@ You may not:
 ## 3. Your notes
 
 Your notes are yours. The app keeps them on your computer. The publisher has
-no copy of them and no way to read them. See the [privacy policy](privacy.md).
+no copy of them and no way to read them. See the [privacy policy]({{ '/privacy/' | relative_url }}).
 
 ## 4. Google Drive, OneDrive and Dropbox
 

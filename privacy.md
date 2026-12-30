@@ -1,6 +1,10 @@
 ---
 title: Privacy policy
+description: How Ariadne Threadkit keeps your notes on your computer, when it connects to the internet, and how encryption works.
 permalink: /privacy/
+layout: default
+prose: true
+thread_spine: true
 ---
 
 # Privacy policy: Ariadne Threadkit
