@@ -738,48 +738,39 @@ p { margin: 0; max-width: 64ch; }
   background: var(--thread);
   transform: translateY(-50%);
 }
-/* Quiet vertical vermilion edge thread anchoring the Guide reading column on desktop */
+/* The guide's reading column sits on the same thin thread as the other pages: dots at both ends, a tick at each section. */
 .guide-body {
+  --guide-gap: 28px;
   position: relative;
   max-width: 72ch;
   min-width: 0;
-  padding-left: 28px;
-  border-left: 2px solid var(--line);
+  padding-left: var(--guide-gap);
+  border-left: 2px solid var(--thread);
 }
-.guide-body h2[id] {
-  position: relative;
-}
-.guide-body h2[id]::before {
+.guide-body::before,
+.guide-body::after {
   content: "";
   position: absolute;
-  left: -29px;
-  top: 0.56em;
-  width: 14px;
-  height: 2px;
-  background: var(--thread);
-}
-.guide-body h2[id]:first-of-type::after {
-  content: "";
-  position: absolute;
-  left: -34px;
-  top: calc(0.56em - 4px);
-  width: 10px;
-  height: 10px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
   background: var(--thread);
 }
+.guide-body::before { top: -4px; }
+.guide-body::after { bottom: -4px; }
+.guide-body h2[id] { position: relative; }
+.guide-body h2[id]::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--guide-gap));
+  top: 0.56em;
+  width: calc(var(--guide-gap) - 8px);
+  height: 2px;
+  background: var(--thread);
+}
 @media (max-width: 960px) {
-  .guide-body {
-    padding-left: 20px;
-    border-left: 2px solid var(--thread);
-  }
-  .guide-body h2[id]::before {
-    left: -21px;
-    width: 10px;
-  }
-  .guide-body h2[id]:first-of-type::after {
-    left: -26px;
-  }
+  .guide-body { --guide-gap: 20px; margin-left: 6px; }
 }
 .guide-mobile-toc {
   display: none;
