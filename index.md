@@ -187,14 +187,14 @@ thread_spine: true
   <div class="download-grid">
     <div class="dl-block">
       <h3>Windows</h3>
-      <p><a class="btn" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.2/Ariadne-Threadkit_0.23.2_x64-setup.exe">Download for Windows (.exe)</a></p>
+      <p><a class="btn" id="dl-windows" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.3/Ariadne-Threadkit_0.23.3_x64-setup.exe">Download for Windows (.exe)</a></p>
       <p class="dl-note">Open the downloaded file. The installer isn’t signed yet, so Windows may show a blue box “Windows protected your PC”. Click <strong>More info</strong>, then <strong>Run anyway</strong>. It installs for your user only and doesn’t need administrator rights.</p>
       <p class="checksum" id="sha-windows"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in PowerShell: <code>Get-FileHash .\Ariadne-Threadkit_*_x64-setup.exe</code></p>
     </div>
 
     <div class="dl-block">
       <h3>Linux (Debian, Ubuntu and similar)</h3>
-      <p><a class="btn" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.2/Ariadne-Threadkit_0.23.2_amd64.deb">Download for Linux (.deb)</a></p>
+      <p><a class="btn" id="dl-linux" href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/download/v0.23.3/Ariadne-Threadkit_0.23.3_amd64.deb">Download for Linux (.deb)</a></p>
       <p class="dl-note">Then, in a terminal in the download folder, run:</p>
       <pre class="cmd-box"><code id="linux-command">sudo apt install ./Ariadne-Threadkit_*_amd64.deb</code></pre>
       <p class="checksum" id="sha-linux"><span class="sha">SHA-256: see the</span> <a href="https://github.com/abc232648-cloud/ariadne-threadkit/releases/latest">releases page</a><span class="sha-end">.</span> Check it in a terminal: <code>sha256sum Ariadne-Threadkit_*_amd64.deb</code></p>
