@@ -451,8 +451,8 @@ belong to no note. Tasks stay in the workspace they were made in.
   something is), **Upcoming** (the next 7 days), **Inbox** (tasks in no note
   yet) and **Done**, each with a small count. Point at a tab for its name;
   the line under the tabs says which you chose. The tab and the project
-  you clicked work together as one filter: *job agent* + **Due** shows only
-  job agent's tasks that are due. The list under them shows those tasks while
+  you clicked work together as one filter: *garden* + **Due** shows only
+  garden's tasks that are due. The list under them shows those tasks while
   your note stays open: tick one there, or click it to open it. Tasks from
   the note you have open are marked with a line at their left; the others
   stay in the list. **Open … in
