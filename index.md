@@ -181,7 +181,7 @@ thread_spine: true
   <span class="station-label">03 · The thread ends here</span>
   <div class="station-head">
     <h2 id="download-heading">Download Ariadne Threadkit</h2>
-    <p id="release-line">The newest version, for Windows and Linux.</p>
+    <p>A private notepad that links your notes for you.<br><span id="release-line">The newest version, for Windows and Linux.</span></p>
   </div>
 
   <div class="download-grid">
